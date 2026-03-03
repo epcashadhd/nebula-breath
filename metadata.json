@@ -1,0 +1,7 @@
+{
+  "name": "Nebula Breath",
+  "description": "A muscle tension and relaxation practice tool for ASD students using generative audio and visuals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
